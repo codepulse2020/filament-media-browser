@@ -244,7 +244,7 @@
                                 @if($contents['folders'] !== [])
                                     <div class="mb-3 flex flex-wrap gap-2">
                                         @foreach($contents['folders'] as $folder)
-                                            <x-filament::button size="sm" color="gray" icon="heroicon-o-folder" wire:click="navigateToFolder(@js($folder))">
+                                            <x-filament::button size="sm" color="gray" icon="heroicon-o-folder" wire:click="navigateToFolder({{ \Illuminate\Support\Js::from($folder) }})">
                                                 {{ $folder }}
                                             </x-filament::button>
                                         @endforeach
@@ -316,7 +316,7 @@
                                                         icon="heroicon-o-trash"
                                                         color="danger"
                                                         size="sm"
-                                                        wire:click.stop="deleteFile(@js($file['path']))"
+                                                        wire:click.stop="deleteFile({{ \Illuminate\Support\Js::from($file['path']) }})"
                                                         wire:confirm="{{ __('filament-media-browser::messages.confirm_delete_file') }}"
                                                         :label="__('filament-media-browser::messages.delete')"
                                                         class="bg-white/80 backdrop-blur-sm dark:bg-gray-800/80"

@@ -47,7 +47,7 @@
                     icon="heroicon-o-trash"
                     color="danger"
                     size="sm"
-                    wire:click.stop="deleteFolderByPath(@js($item['path']))"
+                    wire:click.stop="deleteFolderByPath({{ \Illuminate\Support\Js::from($item['path']) }})"
                     wire:confirm="{{ __('filament-media-browser::messages.confirm_delete_folder') }}"
                     :label="__('filament-media-browser::messages.delete')"
                 />
