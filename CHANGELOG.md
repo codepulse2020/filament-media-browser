@@ -2,7 +2,7 @@
 
 All notable changes to `filament-media-browser` will be documented in this file.
 
-## v2.0.0 - Unreleased
+## v2.0.0 - 2026-11-30
 
 Locations and upload rules now come from `codepulse2020/media-upload` profiles. This is a breaking release: follow the upgrade steps below and see "Upgrading" in the README.
 
