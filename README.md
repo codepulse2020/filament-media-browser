@@ -311,7 +311,7 @@ php artisan vendor:publish --tag="filament-media-browser-views"
 composer test
 ```
 
-GitHub Actions runs the Filament 3, 4, and 5 test matrix on Laravel 12. Laravel 10 and 11 remain accepted where Filament supports them, but they are not part of the matrix. The S3 suite runs against [AWS Emulator](https://docs.aws.amazon.com/emulator/latest/userguide/), using a pinned and signature-verified package. With `aws-emulator` installed on Linux, use the same test runner locally:
+GitHub Actions runs the Filament 3, 4, and 5 test matrix on Laravel 12 and 13. Laravel 13 needs PHP 8.3 and `codepulse2020/media-upload` 1.2. Laravel 10 and 11 remain accepted where Filament supports them, but they are not part of the matrix. The S3 suite runs against [AWS Emulator](https://docs.aws.amazon.com/emulator/latest/userguide/), using a pinned and signature-verified package. With `aws-emulator` installed on Linux, use the same test runner locally:
 
 ```bash
 bash tests/run-aws-emulator.sh
