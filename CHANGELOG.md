@@ -2,7 +2,7 @@
 
 All notable changes to `filament-media-browser` will be documented in this file.
 
-## Unreleased
+## v2.1.0 - 2026-11-30
 
 ### Added
 - Laravel 13 support. It needs PHP 8.3 and `codepulse2020/media-upload` 1.2.
