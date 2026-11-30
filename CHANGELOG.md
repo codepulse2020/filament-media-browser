@@ -2,7 +2,7 @@
 
 All notable changes to `filament-media-browser` will be documented in this file.
 
-## Unreleased
+## v2.1.1 - 2026-11-30
 
 ### Fixed
 - The delete file, delete folder and paginated folder buttons did nothing because Blade does not compile `@js()` in component attributes. Republish published views to get the fix.
